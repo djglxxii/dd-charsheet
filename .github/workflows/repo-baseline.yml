@@ -1,0 +1,47 @@
+name: Repo Baseline
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate required files
+        run: |
+          test -f README.md
+          test -f AGENTS.md
+          test -f .env.example
+          test -f .mcp.json
+          test -f .vscode/mcp.json
+          test -f .codex/config.toml
+          test -f docs/specs/product-spec.md
+          test -f docs/specs/accessibility-requirements.md
+          test -f docs/specs/spellcasting-spec.md
+          test -f docs/specs/character-library-spec.md
+          test -f docs/architecture/content-data-strategy.md
+          test -f docs/architecture/data-resilience-and-recovery.md
+
+      - name: Validate JSON and TOML config
+        run: |
+          python - <<'PY'
+          import json
+          import pathlib
+          import tomllib
+
+          for path in [".mcp.json", ".vscode/mcp.json"]:
+              json.loads(pathlib.Path(path).read_text())
+
+          tomllib.loads(pathlib.Path(".codex/config.toml").read_text())
+          print("Config files parsed successfully.")
+          PY

@@ -1,0 +1,23 @@
+# Repository reference configuration for Codex MCP servers.
+# If your Codex installation does not read project-local config, merge these
+# entries into ~/.codex/config.toml.
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["@playwright/mcp@latest"]
+
+[mcp_servers.shadcn]
+command = "npx"
+args = ["shadcn@latest", "mcp"]
+
+[mcp_servers."next-devtools"]
+command = "npx"
+args = ["-y", "next-devtools-mcp@latest"]
+
+[mcp_servers."microsoft-learn"]
+url = "https://learn.microsoft.com/api/mcp"
+
+# Optional GitHub MCP server:
+# [mcp_servers.github]
+# command = "docker"
+# args = ["run", "-i", "--rm", "-e", "GITHUB_PERSONAL_ACCESS_TOKEN", "ghcr.io/github/github-mcp-server"]
