@@ -29,13 +29,13 @@ Use it for:
 2. Do not push cloud concerns into `domain/`.
 3. Prefer changes in `lib/` and configuration layers for infrastructure integration.
 4. If Azure-only decisions force a major architecture shift, update:
-   - `docs/architecture/technical-architecture.md`
-   - `docs/specs/product-spec.md`
+   - `docs/design_guide.md`
+   - `docs/tech_stack.md`
 
 ## Current repo position
 
-- hosting target may be Azure
-- backend stack is still intentionally flexible at this stage
+- primary hosting target is Vercel; Azure is an option for future backend services (auth, storage, sync)
+- Supabase is the planned database/sync layer when cloud features are introduced
 - no production cloud adapter should be treated as settled until explicitly documented
 
 ## Helpful checks

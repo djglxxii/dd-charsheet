@@ -15,9 +15,9 @@ description: Use when working on Dungeons & Dragons 5e rules, Dragonlance-specif
 
 Read these first:
 
-- `docs/specs/product-spec.md`
-- `docs/research/dragonlance-research-summary.md`
-- `docs/architecture/technical-architecture.md`
+- `docs/design_guide.md`
+- `docs/tech_stack.md`
+- `docs/research/research-synthesis.md`
 
 ## Working rules
 

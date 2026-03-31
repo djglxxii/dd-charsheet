@@ -121,6 +121,7 @@ Contains stable character data:
 * Skills
 * Feats and features
 * Senses, languages
+* Character portrait (user-uploaded image)
 
 This is edited infrequently.
 
