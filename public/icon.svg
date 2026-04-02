@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="#1a1025"/>
+  <!-- d20 outline: regular icosahedron face projection -->
+  <!-- Outer pentagon -->
+  <polygon
+    points="256,48 464,192 400,432 112,432 48,192"
+    fill="none"
+    stroke="#7c3aed"
+    stroke-width="18"
+    stroke-linejoin="round"
+  />
+  <!-- Inner lines (icosahedron projection) -->
+  <!-- Top vertex to sides -->
+  <line x1="256" y1="48"  x2="256" y2="200" stroke="#7c3aed" stroke-width="12" stroke-linecap="round"/>
+  <line x1="464" y1="192" x2="256" y2="200" stroke="#7c3aed" stroke-width="12" stroke-linecap="round"/>
+  <line x1="400" y1="432" x2="256" y2="200" stroke="#7c3aed" stroke-width="12" stroke-linecap="round"/>
+  <line x1="112" y1="432" x2="256" y2="200" stroke="#7c3aed" stroke-width="12" stroke-linecap="round"/>
+  <line x1="48"  y1="192" x2="256" y2="200" stroke="#7c3aed" stroke-width="12" stroke-linecap="round"/>
+  <!-- "20" text in center face -->
+  <text
+    x="256" y="230"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    font-family="system-ui, sans-serif"
+    font-size="110"
+    font-weight="800"
+    fill="#a78bfa"
+    letter-spacing="-4"
+  >20</text>
+</svg>

@@ -8,11 +8,11 @@
 
 ## Tasks
 
-- [ ] **4.1** Create character store (`store/character-store.ts`): state for `characters`, `activeCharacterId`, `loading`, `error`. Actions: `loadCharacters`, `setActiveCharacter`, `createCharacter`, `updateCharacter`, `deleteCharacter`. All actions persist to Dexie via repositories.
-- [ ] **4.2** Create session store (`store/session-store.ts`): state for active `session`. Actions: `loadSession`, `takeDamage`, `heal`, `setTempHp`, `toggleCondition`, `setExhaustion`, `useSpellSlot`, `restoreSpellSlot`, `rollDeathSave`, `setConcentration`, `useAction`, `resetActionEconomy`, `toggleInspiration`, `shortRest`, `longRest`, `saveSession`. All mutations use domain rule functions. Auto-save to Dexie via `subscribe`.
-- [ ] **4.3** Create derived stats store (`store/derived-stats-store.ts`): read-only store that recomputes when character store changes. Exposes all derived values (modifiers, skills, saves, AC, initiative, max HP, spell DC, spell slots, carrying capacity, passive perception) as `DerivedValue` objects.
-- [ ] **4.4** Create dice store (`store/dice-store.ts`): `lastRoll`, `rollHistory`, `roll(config)`, `clearHistory`. Handles advantage (roll 2, take higher), disadvantage (roll 2, take lower), and advantage + disadvantage cancellation.
-- [ ] **4.5** Write tests (`tests/store/`): `session-store.test.ts` (damage/heal, rests, death saves), `dice-store.test.ts` (roll mechanics, advantage/disadvantage).
+- [x] **4.1** Create character store (`store/character-store.ts`): state for `characters`, `activeCharacterId`, `loading`, `error`. Actions: `loadCharacters`, `setActiveCharacter`, `createCharacter`, `updateCharacter`, `deleteCharacter`. All actions persist to Dexie via repositories.
+- [x] **4.2** Create session store (`store/session-store.ts`): state for active `session`. Actions: `loadSession`, `takeDamage`, `heal`, `setTempHp`, `toggleCondition`, `setExhaustion`, `useSpellSlot`, `restoreSpellSlot`, `rollDeathSave`, `setConcentration`, `useAction`, `resetActionEconomy`, `toggleInspiration`, `shortRest`, `longRest`, `saveSession`. All mutations use domain rule functions. Auto-save to Dexie via `subscribe`.
+- [x] **4.3** Create derived stats store (`store/derived-stats-store.ts`): read-only store that recomputes when character store changes. Exposes all derived values (modifiers, skills, saves, AC, initiative, max HP, spell DC, spell slots, carrying capacity, passive perception) as `DerivedValue` objects.
+- [x] **4.4** Create dice store (`store/dice-store.ts`): `lastRoll`, `rollHistory`, `roll(config)`, `clearHistory`. Handles advantage (roll 2, take higher), disadvantage (roll 2, take lower), and advantage + disadvantage cancellation.
+- [x] **4.5** Write tests (`tests/store/`): `session-store.test.ts` (damage/heal, rests, death saves), `dice-store.test.ts` (roll mechanics, advantage/disadvantage).
 
 ---
 

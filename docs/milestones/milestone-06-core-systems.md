@@ -8,14 +8,14 @@
 
 ## Tasks
 
-- [ ] **6.1** Build dice roller component (`components/dice-roller.tsx`): bottom sheet (shadcn Sheet), d20 button with advantage/disadvantage toggle, custom dice expression input, result display with breakdown, roll history (last 10), integrated with dice store.
-- [ ] **6.2** Build HP tracker component (`components/hp-tracker.tsx`): large HP display, "Take Damage" / "Heal" / "Temp HP" buttons each opening a number input, bloodied indicator at <= 50% max, auto-transition to death saves at 0 HP.
-- [ ] **6.3** Build death saves component (`components/death-saves.tsx`): three success + three failure circles, "Roll Death Save" button using dice store, nat 1 = 2 failures, nat 20 = revive, 3 successes = stable, 3 failures = dead, manual override by tapping circles.
-- [ ] **6.4** Build conditions panel (`components/conditions-panel.tsx`): grid of 15 condition badges, tap to toggle, active conditions visually highlighted, exhaustion has level selector (0-6), active conditions show in play screen header.
-- [ ] **6.5** Build concentration tracker (`components/concentration-tracker.tsx`): shows active concentration spell, "Drop Concentration" button, auto-prompt CON save on damage (DC = max of 10 or half damage).
-- [ ] **6.6** Build quick-roll buttons on play screen: tap a skill name to roll d20 + skill bonus, tap a save to roll d20 + save bonus. Each shows total modifier.
-- [ ] **6.7** Build "explain value" popover: tapping any derived stat shows source breakdown (e.g., "Base: 10, DEX: +3, Shield: +2 = 15") using `DerivedValue.sources`.
-- [ ] **6.8** Add action economy tracker to play screen: Action / Bonus Action / Reaction indicators, tap to mark used, "New Turn" resets all.
+- [x] **6.1** Build dice roller component (`components/dice-roller.tsx`): bottom sheet (shadcn Sheet), d20 button with advantage/disadvantage toggle, custom dice expression input, result display with breakdown, roll history (last 10), integrated with dice store.
+- [x] **6.2** Build HP tracker component (`components/hp-tracker.tsx`): large HP display, "Take Damage" / "Heal" / "Temp HP" buttons each opening a number input, bloodied indicator at <= 50% max, auto-transition to death saves at 0 HP.
+- [x] **6.3** Build death saves component (`components/death-saves.tsx`): three success + three failure circles, "Roll Death Save" button using dice store, nat 1 = 2 failures, nat 20 = revive, 3 successes = stable, 3 failures = dead, manual override by tapping circles.
+- [x] **6.4** Build conditions panel (`components/conditions-panel.tsx`): grid of 15 condition badges, tap to toggle, active conditions visually highlighted, exhaustion has level selector (0-6), active conditions show in play screen header.
+- [x] **6.5** Build concentration tracker (`components/concentration-tracker.tsx`): shows active concentration spell, "Drop Concentration" button, auto-prompt CON save on damage (DC = max of 10 or half damage).
+- [x] **6.6** Build quick-roll buttons on play screen: tap a skill name to roll d20 + skill bonus, tap a save to roll d20 + save bonus. Each shows total modifier.
+- [x] **6.7** Build "explain value" popover: tapping any derived stat shows source breakdown (e.g., "Base: 10, DEX: +3, Shield: +2 = 15") using `DerivedValue.sources`.
+- [x] **6.8** Add action economy tracker to play screen: Action / Bonus Action / Reaction indicators, tap to mark used, "New Turn" resets all.
 
 ---
 

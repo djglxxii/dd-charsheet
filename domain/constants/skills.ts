@@ -1,0 +1,66 @@
+import { Ability } from "./abilities";
+
+export enum Skill {
+  Acrobatics = "acrobatics",
+  AnimalHandling = "animalHandling",
+  Arcana = "arcana",
+  Athletics = "athletics",
+  Deception = "deception",
+  History = "history",
+  Insight = "insight",
+  Intimidation = "intimidation",
+  Investigation = "investigation",
+  Medicine = "medicine",
+  Nature = "nature",
+  Perception = "perception",
+  Performance = "performance",
+  Persuasion = "persuasion",
+  Religion = "religion",
+  SleightOfHand = "sleightOfHand",
+  Stealth = "stealth",
+  Survival = "survival",
+}
+
+export const SKILL_ABILITY_MAP: Record<Skill, Ability> = {
+  [Skill.Acrobatics]: Ability.Dexterity,
+  [Skill.AnimalHandling]: Ability.Wisdom,
+  [Skill.Arcana]: Ability.Intelligence,
+  [Skill.Athletics]: Ability.Strength,
+  [Skill.Deception]: Ability.Charisma,
+  [Skill.History]: Ability.Intelligence,
+  [Skill.Insight]: Ability.Wisdom,
+  [Skill.Intimidation]: Ability.Charisma,
+  [Skill.Investigation]: Ability.Intelligence,
+  [Skill.Medicine]: Ability.Wisdom,
+  [Skill.Nature]: Ability.Intelligence,
+  [Skill.Perception]: Ability.Wisdom,
+  [Skill.Performance]: Ability.Charisma,
+  [Skill.Persuasion]: Ability.Charisma,
+  [Skill.Religion]: Ability.Intelligence,
+  [Skill.SleightOfHand]: Ability.Dexterity,
+  [Skill.Stealth]: Ability.Dexterity,
+  [Skill.Survival]: Ability.Wisdom,
+};
+
+export const SKILLS = Object.values(Skill);
+
+export const SKILL_LABELS: Record<Skill, string> = {
+  [Skill.Acrobatics]: "Acrobatics",
+  [Skill.AnimalHandling]: "Animal Handling",
+  [Skill.Arcana]: "Arcana",
+  [Skill.Athletics]: "Athletics",
+  [Skill.Deception]: "Deception",
+  [Skill.History]: "History",
+  [Skill.Insight]: "Insight",
+  [Skill.Intimidation]: "Intimidation",
+  [Skill.Investigation]: "Investigation",
+  [Skill.Medicine]: "Medicine",
+  [Skill.Nature]: "Nature",
+  [Skill.Perception]: "Perception",
+  [Skill.Performance]: "Performance",
+  [Skill.Persuasion]: "Persuasion",
+  [Skill.Religion]: "Religion",
+  [Skill.SleightOfHand]: "Sleight of Hand",
+  [Skill.Stealth]: "Stealth",
+  [Skill.Survival]: "Survival",
+};

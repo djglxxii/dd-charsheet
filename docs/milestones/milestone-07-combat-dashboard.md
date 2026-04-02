@@ -9,14 +9,14 @@
 
 ## Tasks
 
-- [ ] **7.1** Create combat page (`app/characters/[id]/combat/page.tsx`): full-screen combat layout, visually distinct from play screen (different accent), accessible via bottom nav "Combat" tab.
-- [ ] **7.2** Build initiative tracker (`components/combat/initiative-tracker.tsx`): input field for result, "Roll Initiative" button (d20 + initiative bonus), display current value prominently.
-- [ ] **7.3** Build action economy panel (`components/combat/action-economy.tsx`): large thumb-friendly buttons for Action/Bonus Action/Reaction, available (bright) vs used (dimmed), "New Turn" resets all.
-- [ ] **7.4** Build movement tracker (`components/combat/movement-tracker.tsx`): total movement (speed - exhaustion penalty), 5ft decrement buttons, reset on new turn, visual remaining movement indicator.
-- [ ] **7.5** Build attack panel (`components/combat/attack-panel.tsx`): list of equipped weapons with pre-calculated attack bonus and damage dice, tap to roll attack, then roll damage on hit.
-- [ ] **7.6** Build quick spell casting (`components/combat/spell-quick-cast.tsx`): list of prepared combat spells (favorites first), shows slot cost and casting time, tap to cast (expends slot, sets concentration), cantrips section.
-- [ ] **7.7** Integrate death saves: death saves component appears automatically when HP is 0, replaces combat action panels.
-- [ ] **7.8** Build combat status bar at top: HP (with bloodied), AC, active conditions, concentration status. Always visible.
+- [x] **7.1** Create combat page (`app/characters/[id]/combat/page.tsx`): full-screen combat layout, visually distinct from play screen (different accent), accessible via bottom nav "Combat" tab.
+- [x] **7.2** Build initiative tracker (`components/combat/initiative-tracker.tsx`): input field for result, "Roll Initiative" button (d20 + initiative bonus), display current value prominently.
+- [x] **7.3** Build action economy panel (`components/combat/action-economy.tsx`): large thumb-friendly buttons for Action/Bonus Action/Reaction, available (bright) vs used (dimmed), "New Turn" resets all.
+- [x] **7.4** Build movement tracker (`components/combat/movement-tracker.tsx`): total movement (speed - exhaustion penalty), 5ft decrement buttons, reset on new turn, visual remaining movement indicator.
+- [x] **7.5** Build attack panel (`components/combat/attack-panel.tsx`): list of equipped weapons with pre-calculated attack bonus and damage dice, tap to roll attack, then roll damage on hit.
+- [x] **7.6** Build quick spell casting (`components/combat/spell-quick-cast.tsx`): list of prepared combat spells (favorites first), shows slot cost and casting time, tap to cast (expends slot, sets concentration), cantrips section.
+- [x] **7.7** Integrate death saves: death saves component appears automatically when HP is 0, replaces combat action panels.
+- [x] **7.8** Build combat status bar at top: HP (with bloodied), AC, active conditions, concentration status. Always visible.
 
 ---
 

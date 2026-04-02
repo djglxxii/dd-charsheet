@@ -8,31 +8,31 @@
 
 ## Current State
 
-- **Active Milestone**: None
-- **Active Task**: None
-- **Status**: Not Started
-- **Last Updated**: 2026-03-30
-- **Last Updated By**: (initial creation)
+- **Active Milestone**: — (all milestones complete)
+- **Active Task**: none
+- **Status**: complete
+- **Last Updated**: 2026-04-01
+- **Last Updated By**: Claude
 
 ---
 
 ## Milestone Progress
 
-| #  | Milestone                        | Status      | Verified |
-|----|----------------------------------|-------------|----------|
-| 1  | Project Scaffolding and Tooling  | not_started | no       |
-| 2  | Domain Layer -- Data Models      | not_started | no       |
-| 3  | Persistence Layer (Dexie.js)     | not_started | no       |
-| 4  | State Management (Zustand)       | not_started | no       |
-| 5  | UI Shell -- Layout and Nav       | not_started | no       |
-| 6  | Core Systems -- Dice, HP, etc.   | not_started | no       |
-| 7  | Combat Dashboard                 | not_started | no       |
-| 8  | Spells and Features              | not_started | no       |
-| 9  | Inventory                        | not_started | no       |
-| 10 | Notes System                     | not_started | no       |
-| 11 | Rest Workflows                   | not_started | no       |
-| 12 | PWA and Offline Support          | not_started | no       |
-| 13 | Testing and Polish               | not_started | no       |
+| #  | Milestone                        | Status                | Verified |
+|----|----------------------------------|-----------------------|----------|
+| 1  | Project Scaffolding and Tooling  | verified              | yes      |
+| 2  | Domain Layer -- Data Models      | verified              | yes      |
+| 3  | Persistence Layer (Dexie.js)     | verified              | yes      |
+| 4  | State Management (Zustand)       | verified              | yes      |
+| 5  | UI Shell -- Layout and Nav       | verified              | yes      |
+| 6  | Core Systems -- Dice, HP, etc.   | verified              | yes      |
+| 7  | Combat Dashboard                 | verified              | yes      |
+| 8  | Spells and Features              | verified              | yes      |
+| 9  | Inventory                        | verified              | yes      |
+| 10 | Notes System                     | verified              | yes      |
+| 11 | Rest Workflows                   | verified              | yes      |
+| 12 | PWA and Offline Support          | verified              | yes      |
+| 13 | Testing and Polish               | verified              | yes      |
 
 ---
 
@@ -53,6 +53,19 @@
 
 | Date | Milestone | Result | Notes |
 |------|-----------|--------|-------|
+| 2026-03-30 | M1 Project Scaffolding | verified | Accepted by user |
+| 2026-03-30 | M2 Domain Layer | verified | Accepted by user |
+| 2026-03-30 | M3 Persistence Layer | verified | Accepted by user |
+| 2026-03-31 | M4 State Management | verified | Accepted by user |
+| 2026-03-31 | M5 UI Shell | verified | Accepted by user |
+| 2026-03-31 | M6 Core Systems | verified | Accepted by user |
+| 2026-03-31 | M7 Combat Dashboard | verified | Accepted by user |
+| 2026-03-31 | M8 Spells and Features | verified | Accepted by user |
+| 2026-04-01 | M9 Inventory | verified | Accepted by user |
+| 2026-04-01 | M10 Notes System | verified | Accepted by user |
+| 2026-04-01 | M11 Rest Workflows | verified | Accepted by user |
+| 2026-04-01 | M12 PWA and Offline Support | verified | Accepted by user |
+| 2026-04-01 | M13 Testing and Polish | verified | Accepted by user |
 
 ---
 
