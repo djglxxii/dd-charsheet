@@ -51,7 +51,9 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
           <OfflineIndicator />
-          <main className="flex-1 pb-20">{children}</main>
+          <div className="mx-auto w-full max-w-4xl">
+            <main className="flex-1 pb-20">{children}</main>
+          </div>
         </ThemeProvider>
       </body>
     </html>
